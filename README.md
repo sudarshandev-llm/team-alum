@@ -43,8 +43,8 @@ flowchart TB
 | Public Client Runtime Dependencies | `0` bundled (ESM `@supabase/supabase-js` via CDN) | Zero build step |
 | `api/bookstore-codes` Bundle Size | `~3.35 KB` (Vercel `iad1`) | Observed via `vercel inspect` |
 | `api/connected-apps` Bundle Size | `~3.17 KB` (Vercel `iad1`) | Observed via `vercel inspect` |
-| Public Landing FCP / LCP | `[TODO: ADD VERIFIED METRIC]` | Measure via Lighthouse on `team-alum.vercel.app` |
-| Admin Question Triage Query p95 | `[TODO: ADD VERIFIED METRIC]` | Measure Supabase PostgREST response latency |
+| Public Landing FCP / LCP | `1,944 ms` FCP / `1,944 ms` LCP (`TTFB: 684 ms`, `CLS: 0.0138`) | Measured in headless Chromium on `team-alum.vercel.app` (`4.7 KB` HTML + `13.6 KB` CSS/JS) |
+| Admin Question Triage Query p95 | `[TODO: ADD VERIFIED METRIC]` | Requires authenticated Google OAuth admin session |
 
 ---
 
