@@ -9,7 +9,7 @@
 - **Headquarters**: Pune, Maharashtra, India
 - **Official Website**: https://team-alum.vercel.app
 - **GitHub Organization**: https://github.com/teamalumorg-develop
-- **Founder**: Sudarshan Sunil Hadmode (https://sudarshan.dev)
+- **Founder**: Sudarshan Sunil Hadmode (https://sudarshandev-llm.github.io/sudarshan-portfolio/)
 - **Co-Founder**: Soham Arvind Takale
 - **Server & Infrastructure Director**: Kaustubh Vishnudas Mudpe
 - **Tagline**: Building intelligent tools for students.
@@ -22,7 +22,7 @@ Team Alum is an independent student-led technology and artificial intelligence i
 ---
 
 ## Flagship Products & Ecosystem
-- **Alumni AI** (https://alumni-ai-teamalum.vercel.app/): Flagship multi-mode artificial intelligence assistant and student workspace. Features integrated Chrome-powered web research, live code/app preview in Artifact Studio, document analysis, and academic assistance.
+- **Alumni AI** (https://alumni-ai-teamalum.vercel.app/): Flagship multi-mode artificial intelligence assistant and student workspace. Features SSRF-guarded DuckDuckGo HTML web research, live code/app preview in Artifact Studio, document analysis, and academic assistance.
 - **Team Alum Official Portal** (https://team-alum.vercel.app/): Core platform providing public updates, team profiles, and direct community inquiry handling.
 - **Atlera Timer** (https://atlera-timer.vercel.app/): Minimalist, distraction-free study and deep-work productivity timer designed for focused learning sessions.
 - **Nexora Platform** (https://app-c0l89hyi92pt.appmedo.com): Student productivity and digital organizational environment.
