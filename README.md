@@ -45,10 +45,6 @@ flowchart TB
    npx serve .
    ```
 
-## What I Learned
-
-_To be added by Sudarshan Hadmode._
-
 ## Credits
 
 Built by **Sudarshan Sunil Hadmode** and **Soham Arvind Takale**, with infrastructure operations by **Kaustubh Vishnudas Mudpe**. *(Existing repo mention preserved unchanged pending Phase 3 review.)*
