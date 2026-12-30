@@ -21,7 +21,7 @@
 ### Sudarshan Sunil Hadmode — Founder & Lead Engineer
 - **Role**: Founder, Chief Architect, AI & Full-Stack Engineer, UI/UX Designer
 - **Age**: 17
-- **Portfolio**: https://sudarshan.dev / https://sudarshanbbs.github.io/sudarshan-portfolio/
+- **Portfolio**: https://sudarshandev-llm.github.io/sudarshan-portfolio/
 - **GitHub**: https://github.com/sudarshandev-llm
 - **Core Focus**: Designing Alumni AI's backend orchestration, building responsive claymorphic/glassmorphic web interfaces, crafting AI agent tool-use architectures, and maintaining zero-bloat web performance.
 
